@@ -13,7 +13,7 @@ import type { Building, RouteRequest, TravelMode } from '../types/route'
 export const STORAGE_KEY = 'recentSearches'
 /** How many recent destinations to keep. */
 export const MAX_RECENT = 5
-export const CURRENT_LOCATION = 'Current location'
+export const CURRENT_LOCATION = 'My location'
 /** Special entry shown in the From list. Its fromId is null, meaning "use my location". */
 export const CURRENT_LOCATION_OPTION: Building = { id: '__current__', name: CURRENT_LOCATION }
 
