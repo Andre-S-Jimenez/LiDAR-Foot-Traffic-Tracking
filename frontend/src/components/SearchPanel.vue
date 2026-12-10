@@ -6,7 +6,7 @@
       <input
         class="search-input"
         v-model="fromText"
-        placeholder="Search buildings..."
+        placeholder="Search UNR buildings..."
         aria-label="From"
         autocomplete="off"
         @focus="onFocus('from')"
@@ -20,7 +20,7 @@
       <input
         class="search-input"
         v-model="toText"
-        placeholder="Search buildings..."
+        placeholder="Search UNR buildings..."
         aria-label="To"
         autocomplete="off"
         @focus="onFocus('to')"
